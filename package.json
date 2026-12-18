@@ -1,0 +1,12 @@
+{
+  "name": "parkwise-smart-parking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Parkwise classroom parking allocator",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
